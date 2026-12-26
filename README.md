@@ -11,6 +11,7 @@ I build clean backend APIs, full-stack web applications, and interactive data pi
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
 | [**PayFlow Orchestrator**](https://github.com/kbr2898/payflow-orchestrator) | Laravel 12, PHP 8.2, MySQL, PHPUnit | Multi-gateway payments (Razorpay, Cashfree, PhonePe, Zaakpay), HMAC/X-VERIFY webhook verification & replay, Shiprocket/Ekart fulfillment |
+| [**StatusPulse Monitor**](https://github.com/kbr2898/statuspulse-monitor) | Laravel 12, Spatie Uptime Monitor, Bootstrap 5, PHPUnit | Live HTTP/SSL endpoint monitoring, latency history, automated incident lifecycle & REST API |
 | [**Task Manager**](https://github.com/kbr2898/task-manager) | Laravel 12, Breeze, Blade, Tailwind, PHPUnit | Full-stack task management app with policy-based authorization and feature tests |
 | [**Auth Blog API**](https://github.com/kbr2898/auth-blog-api) | Laravel 12, REST API, Bearer Token Auth | Token-authenticated blog API with ownership enforcement and feature tests |
 | [**PhonePe Pulse Data Visualization**](https://github.com/kbr2898/Phonepe-data-visualization-streamlit-plotly-) | Python, Streamlit, Plotly, PostgreSQL | Interactive India digital payments dashboard (2018–2023) with parameterized SQL & choropleth maps |
